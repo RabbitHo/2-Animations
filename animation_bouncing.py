@@ -9,6 +9,7 @@ HEIGHT = 600
 
 SCREEN = pygame.display.set_mode((WIDTH, HEIGHT))
 
+print()
 BLACK = (0, 0, 0)
 BLUE = (0, 0, 255)
 
